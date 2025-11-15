@@ -1,0 +1,31 @@
+user_id,genre,mood,character_type,age_group,story_length,preferred_theme,rating
+1,Fantasy,Whimsical,Talking Cat,Young Adult,Short,Magic,4.5
+2,Sci-Fi,Serious,Robot,Adult,Medium,Technology,4.2
+3,Romance,Happy,Princess,Teen,Long,Love,4.8
+4,Horror,Dark,Vampire,Adult,Medium,Supernatural,4.1
+5,Adventure,Exciting,Explorer,Young Adult,Long,Discovery,4.6
+6,Mystery,Suspenseful,Detective,Adult,Medium,Crime,4.3
+7,Fantasy,Magical,Wizard,Teen,Long,Magic,4.7
+8,Sci-Fi,Thoughtful,AI,Adult,Short,Future,4.4
+9,Romance,Melancholic,Artist,Young Adult,Medium,Art,4
+10,Horror,Chilling,Ghost,Adult,Short,Supernatural,4.2
+11,Adventure,Thrilling,Pirate,Teen,Long,Treasure,4.5
+12,Mystery,Intriguing,Spy,Adult,Medium,Espionage,4.1
+13,Fantasy,Epic,Dragon,Young Adult,Long,Magic,4.9
+14,Sci-Fi,Optimistic,Space Explorer,Adult,Medium,Space,4.3
+15,Romance,Passionate,Prince,Teen,Long,Love,4.6
+16,Horror,Disturbing,Monster,Adult,Short,Supernatural,3.9
+17,Adventure,Fun,Adventurer,Young Adult,Medium,Exploration,4.4
+18,Mystery,Clever,Detective,Adult,Long,Crime,4.2
+19,Fantasy,Enchanting,Fairy,Teen,Short,Magic,4.7
+20,Sci-Fi,Dystopian,Rebel,Young Adult,Long,Revolution,4.1
+21,Romance,Sweet,Commoner,Teen,Medium,Love,4.5
+22,Horror,Atmospheric,Witch,Adult,Medium,Supernatural,4
+23,Adventure,Epic,Hero,Young Adult,Long,Quest,4.8
+24,Mystery,Complex,Investigator,Adult,Long,Crime,4.3
+25,Fantasy,Whimsical,Unicorn,Teen,Short,Magic,4.6
+26,Sci-Fi,Realistic,Engineer,Adult,Medium,Technology,4.2
+27,Romance,Dramatic,Noble,Young Adult,Long,Love,4.4
+28,Horror,Psychological,Mad Scientist,Adult,Medium,Science,3.8
+29,Adventure,Wild,Survivor,Teen,Long,Survival,4.7
+30,Mystery,Twisted,Mastermind,Adult,Long,Crime,4.1
